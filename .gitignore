@@ -122,7 +122,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -160,3 +159,4 @@ media
 .nuxt
 
 static/sw.js
+config.bat
